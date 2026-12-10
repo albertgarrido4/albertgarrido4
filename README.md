@@ -1,15 +1,32 @@
-👨‍💻 Welcome to my GitHub!
+<div align="center">
 
-I’m a Software Engineer, graduated in Multiplatform Application Development (DAM) and Web Application Development (DAW). Currently, I’m pursuing a Master’s degree in Artificial Intelligence and Big Data, expanding my knowledge in machine learning, data analysis, and intelligent system development.
+# Hi, I'm Albert 👋
 
-💡 Technologies & Experience:
-I work with languages such as Java, Kotlin, Swift, Python, JavaScript, TypeScript, and PHP, as well as frameworks like Laravel, React, Node.js, and Django. I also have experience with SQL and NoSQL databases, Docker, AWS, and mobile development using Jetpack Compose and SwiftUI.
+<img src="https://readme-typing-svg.demolab.com/?lines=Full+Stack+%26+AI+Engineer;LLM+apps+and+AI+agents;Data+pipelines;From+idea+to+deployment&font=Fira%20Code&size=22&color=58A6FF&center=true&vCenter=true&width=500&height=45&duration=3000&pause=1000" alt="Full Stack and AI Engineer" />
 
-🚀 Passion for Innovation:
-I’m passionate about creating useful, efficient, and well-crafted software. I enjoy exploring new technologies, optimizing processes, and building projects that combine AI, data, and multiplatform development.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/albertgarrido4/)
 
-🌱 Continuous Growth:
-This space reflects my professional journey—from my early projects as a student to my current work as a software engineer. I’m always eager to collaborate, learn, and share knowledge.
+</div>
 
-🔗 Let’s Connect!
-If you’re interested in any of my projects or want to collaborate on ideas related to AI, web, or mobile development, feel free to reach out.
+### About me
+
+- 💼 Software Engineer in Barcelona
+- 🤖 Building with LLMs, AI agents and data pipelines
+- 🎓 Master's in Artificial Intelligence and Big Data, plus DAM and DAW
+- 🎮 Many of my side projects start with a video game
+
+### Tech stack
+
+**AI & Data**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge) ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge) ![Spark](https://img.shields.io/badge/Spark-E25A1C?style=for-the-badge)
+
+<img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,postgres" alt="Python, PyTorch, scikit-learn, PostgreSQL" />
+
+**Web & Cloud**
+
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,django,fastapi,laravel,docker,aws" alt="TypeScript, JavaScript, React, Next.js, Node.js, Django, FastAPI, Laravel, Docker, AWS" />
+
+**Mobile**
+
+<img src="https://skillicons.dev/icons?i=kotlin,swift" alt="Kotlin, Swift" />
