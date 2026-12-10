@@ -10,10 +10,10 @@
 
 ### About me
 
-- 💼 Software Engineer in Barcelona
-- 🤖 Building with LLMs, AI agents and data pipelines
-- 🎓 Master's in Artificial Intelligence and Big Data, plus DAM and DAW
-- 🎮 Many of my side projects start with a video game
+- 💼 Software Engineer in Barcelona, working across the full stack: features, APIs and deployment
+- 🤖 Most interested in LLM apps, AI agents and data pipelines
+- 🎓 Master's in Artificial Intelligence and Big Data, with a background in web and mobile development
+- 🎮⚽ Many of my projects start with video games or football, from an AI agent for esports markets to a fantasy football app
 
 ### Tech stack
 
@@ -29,4 +29,4 @@
 
 **Mobile**
 
-<img src="https://skillicons.dev/icons?i=kotlin,swift" alt="Kotlin, Swift" />
+<img src="https://skillicons.dev/icons?i=kotlin,swift,flutter" alt="Kotlin, Swift, Flutter" />
